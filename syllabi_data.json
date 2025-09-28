@@ -1,0 +1,262 @@
+{
+  "Algorytmy i struktury danych": {
+    "description": "Nauka podstawowych algorytmów, struktur danych i analizy złożoności obliczeniowej",
+    "topics": [
+      "Wprowadzenie do algorytmiki i złożoności obliczeniowej",
+      "Techniki projektowania algorytmów - dziel i rządź",
+      "Programowanie dynamiczne i algorytmy zachłanne",
+      "Przeszukiwanie z nawrotami (backtracking)",
+      "Analiza złożoności czasowej i przestrzennej",
+      "Klasy złożoności obliczeniowej (P, NP, NP-zupełność)",
+      "Struktury danych liniowe - listy, kolejki, stosy",
+      "Drzewa binarne i operacje na nich",
+      "Drzewa AVL i czerwono-czarne (zbalansowane)",
+      "Kopce binarne i kolejki priorytetowe",
+      "Drzewa wielokierunkowe (B-drzewa)",
+      "Algorytmy sortowania (quick sort, merge sort, heap sort)",
+      "Tablice z haszowaniem i funkcje skrótu",
+      "Algorytmy na tekstach i wzorcach",
+      "Podstawowe algorytmy grafowe (DFS, BFS)",
+      "Algorytmy najkrótszych ścieżek (Dijkstra, Floyd-Warshall)"
+    ]
+  },
+  "Architektura i organizacja komputerów": {
+    "description": "Zasady budowy i funkcjonowania systemów komputerowych od poziomów logicznych po architekturalne",
+    "topics": [
+      "Cyfrowy zapis informacji i systemy liczbowe",
+      "Funkcje logiczne i algebra Boole'a",
+      "Metody minimalizacji funkcji logicznych",
+      "Układy arytmetyczne i konwersji kodów",
+      "Multipleksery, demultipleksery i kodery",
+      "Schemat blokowy komputera i model von Neumanna",
+      "Architektura języka wewnętrznego procesora",
+      "Formaty rozkazów i tryby adresacji",
+      "Maszynowa reprezentacja danych",
+      "Realizacja operacji arytmetycznych i logicznych",
+      "Organizacja jednostki centralnej (CPU)",
+      "Sterowanie przewodowe i mikroprogramowe",
+      "Hierarchia pamięci i pamięć podręczna",
+      "Pamięć wirtualna i mechanizmy stronicowania",
+      "Przetwarzanie potokowe i hazardy",
+      "Architektury CISC, RISC i VLIW",
+      "Systemy wieloprocesorowe i równoległość"
+    ]
+  },
+  "Bazy danych": {
+    "description": "Projektowanie, implementacja i zarządzanie systemami baz danych",
+    "topics": [
+      "Podstawowe pojęcia teorii baz danych",
+      "Modele danych - hierarchiczny, sieciowy, relacyjny",
+      "Relacyjny model danych i algebra relacyjna",
+      "Normalizacja baz danych (1NF, 2NF, 3NF, BCNF)",
+      "Projektowanie logiczne i fizyczne baz danych",
+      "Języki zapytań - SQL (DDL, DML, DCL)",
+      "Zaawansowane konstrukcje SQL",
+      "Indeksy i optymalizacja zapytań",
+      "Transakcje i właściwości ACID",
+      "Kontrola współbieżności i blokady",
+      "Odzyskiwanie danych po awariach",
+      "Rozproszone bazy danych",
+      "Hurtownie danych i OLAP",
+      "Bazy danych NoSQL",
+      "Integracja danych i ETL",
+      "Bezpieczeństwo baz danych"
+    ]
+  },
+  "Fizyka 1": {
+    "description": "Podstawy fizyki klasycznej z zastosowaniem matematyki do opisu zjawisk",
+    "topics": [
+      "Metodologia fizyki i układy jednostek",
+      "Metodologia pomiarów i niepewności pomiarowe",
+      "Kinematyka punktu materialnego",
+      "Ruch prostoliniowy jednostajny i jednostajnie zmienny",
+      "Wektory i skalary w fizyce",
+      "Ruch w dwóch i trzech wymiarach",
+      "Ruch krzywoliniowy i rzut ukośny",
+      "Układy inercjalne i nieinercjalne",
+      "Transformacje Galileusza i Lorentza",
+      "Dynamika punktu materialnego - zasady Newtona",
+      "Tarcie i analiza sił",
+      "Praca, energia kinetyczna i moc",
+      "Dynamika bryły sztywnej i moment bezwładności",
+      "Zasady zachowania w mechanice",
+      "Pola zachowawcze i energia potencjalna",
+      "Drgania harmoniczne swobodne i wymuszone",
+      "Pole elektryczne i prawo Coulomba",
+      "Potencjał elektryczny i pojemność",
+      "Prąd elektryczny i prawa Kirchhoffa",
+      "Pole magnetyczne i indukcja elektromagnetyczna"
+    ]
+  },
+  "Fizyka 2": {
+    "description": "Zaawansowane działy fizyki: kwantowa, termodynamika, optyka i fizyka ciała stałego",
+    "topics": [
+      "Obwody prądów zmiennych i transformatory",
+      "Ruch falowy i równanie fali",
+      "Fale elektromagnetyczne i widmo",
+      "Optyka falowa - dyfrakcja i interferencja",
+      "Optyka geometryczna i elementy optyczne",
+      "Polaryzacja światła i ośrodki anizotropowe",
+      "Dualizm korpuskularno-falowy",
+      "Promieniowanie ciała doskonale czarnego",
+      "Zjawisko fotoelektryczne i efekt Comptona",
+      "Falowa natura materii i postulat de Broglie'a",
+      "Model Bohra atomu wodoru",
+      "Mechanika kwantowa i równanie Schrödingera",
+      "Funkcja falowa i zasada nieoznaczoności",
+      "Cząstka w studni potencjału i efekt tunelowy",
+      "Liczby kwantowe i struktura atomu",
+      "Podstawy fizyki ciała stałego",
+      "Pasmowa teoria przewodnictwa",
+      "Termodynamika i przemiany fazowe",
+      "Podstawy fizyki jądrowej"
+    ]
+  },
+  "Język angielski": {
+    "description": "Rozwijanie kompetencji językowych w języku angielskim na poziomie B2",
+    "topics": [
+      "Powtórzenie i systematyzacja gramatyki",
+      "Czasy gramatyczne i narracja",
+      "Strona czynna i bierna",
+      "Mowa zależna i niezależna",
+      "Tryb warunkowy i okresy warunkowe",
+      "Tworzenie pytań i negacji",
+      "Kolokacje i związki frazeologiczne",
+      "Zdania złożone i szyk wyrazów",
+      "Czasowniki modalne i frazowe",
+      "Słownictwo techniczne i informatyczne",
+      "Wyrażanie opinii i argumentowanie",
+      "Prezentacje i wystąpienia publiczne",
+      "Korespondencja formalna i biznesowa",
+      "Czytanie tekstów technicznych",
+      "Komunikacja w środowisku zawodowym",
+      "Przygotowanie do certyfikatów językowych"
+    ]
+  },
+  "Język obcy (II) międzywydziałowy": {
+    "description": "Nauka drugiego języka obcego (niemiecki lub rosyjski) dla studentów z odpowiednim poziomem angielskiego",
+    "topics": [
+      "Podstawy gramatyki wybranego języka",
+      "Słownictwo podstawowe i techniczne",
+      "Komunikacja w sytuacjach codziennych",
+      "Czytanie tekstów prostych",
+      "Pisanie krótkich tekstów",
+      "Rozumienie ze słuchu",
+      "Mówienie w podstawowych sytuacjach",
+      "Kultura krajów obszaru językowego",
+      "Terminologia informatyczna",
+      "Prezentacje w języku obcym",
+      "Korespondencja podstawowa",
+      "Przygotowanie do egzaminów certyfikacyjnych",
+      "Rozumienie instrukcji technicznych",
+      "Komunikacja w środowisku międzynarodowym",
+      "Słownictwo branżowe IT",
+      "Praktyczne zastosowania języka"
+    ]
+  },
+  "Programowanie obiektowe": {
+    "description": "Paradygmat programowania obiektowego z zastosowaniem języków C++ i Java",
+    "topics": [
+      "Koncepcja i zasady programowania obiektowego",
+      "Klasy i obiekty - definicje i implementacja",
+      "Hermetyzacja danych i metod",
+      "Konstruktory i destruktory",
+      "Dziedziczenie klas i hierarchie",
+      "Polimorfizm i funkcje wirtualne",
+      "Przeciążanie funkcji i operatorów",
+      "Szablony funkcji i klas (templates)",
+      "Obsługa wyjątków (exceptions)",
+      "Biblioteka STL w C++",
+      "Wzorce projektowe (design patterns)",
+      "Modelowanie w UML",
+      "Projektowanie obiektowe",
+      "Refaktoryzacja kodu",
+      "Testowanie oprogramowania obiektowego",
+      "Dokumentacja kodu i projektów"
+    ]
+  },
+  "Rezerwacja": {
+    "description": "Spotkania organizacyjne dotyczące planowania zajęć i koordynacji studiów",
+    "topics": [
+      "Organizacja planu zajęć",
+      "Koordynacja między przedmiotami",
+      "Planowanie projektów zespołowych",
+      "Ustalanie terminów zaliczeń",
+      "Informacje o praktykach zawodowych",
+      "Przygotowanie do egzaminów",
+      "Konsultacje z promotorami prac",
+      "Planowanie prac dyplomowych",
+      "Organizacja laboratoriów",
+      "Koordynacja zasobów technicznych",
+      "Harmonogram semestrów",
+      "Procedury zaliczeniowe",
+      "Rekrutacja do projektów badawczych",
+      "Planowanie wycieczek technicznych",
+      "Organizacja konferencji studenckich",
+      "Sprawy administracyjne studiów"
+    ]
+  },
+  "Systemy Operacyjne": {
+    "description": "Budowa, zasady działania i administracja systemów operacyjnych",
+    "topics": [
+      "Wprowadzenie do systemów operacyjnych",
+      "Struktura i komponenty systemów OS",
+      "Procesy i zarządzanie procesami",
+      "Wątki i programowanie wielowątkowe",
+      "Szeregowanie procesów i algorytmy",
+      "Synchronizacja procesów i wątków",
+      "Problem zakleszczenia (deadlock)",
+      "Zarządzanie pamięcią operacyjną",
+      "Pamięć wirtualna i stronicowanie",
+      "System plików i organizacja danych",
+      "Urządzenia wejścia-wyjścia",
+      "Sterowniki urządzeń",
+      "Ochrona i bezpieczeństwo systemu",
+      "Systemy czasu rzeczywistego",
+      "Systemy rozproszone i sieciowe",
+      "Administracja systemów Unix/Linux i Windows"
+    ]
+  },
+  "Statystyka matematyczna": {
+    "description": "Metody statystyczne w analizie danych i wnioskowanie statystyczne",
+    "topics": [
+      "Podstawowe pojęcia statystyki",
+      "Populacja, próba i schemat losowania",
+      "Statystyki opisowe i rozkłady",
+      "Miary tendencji centralnej",
+      "Miary rozproszenia i zmienności",
+      "Rozkłady prawdopodobieństwa",
+      "Estymacja punktowa parametrów",
+      "Estymacja przedziałowa",
+      "Testowanie hipotez statystycznych",
+      "Testy parametryczne i nieparametryczne",
+      "Analiza wariancji (ANOVA)",
+      "Analiza korelacji i regresji",
+      "Regresja liniowa i nieliniowa",
+      "Testy zgodności rozkładów",
+      "Statystyka w eksploracji danych",
+      "Zastosowania w informatyce"
+    ]
+  },
+  "Teoria informacji i kodowania": {
+    "description": "Teoretyczne podstawy przesyłania i zabezpieczania informacji",
+    "topics": [
+      "Podstawowe pojęcia teorii informacji",
+      "Miara informacji i entropia",
+      "Kodowanie źródeł informacji",
+      "Standardy kodowania znaków (ASCII, Unicode)",
+      "Kompresja bezstratna - algorytmy Shannona i Huffmana",
+      "Kodowanie arytmetyczne",
+      "Kodowanie słownikowe (LZ77, LZ78, LZW)",
+      "Kodowanie nadmiarowe i kody korekcyjne",
+      "Kody liniowe i kody Hamminga",
+      "Kody cykliczne i wielomiany generujące",
+      "Kody BCH i Reed-Solomon",
+      "Kodowanie kanałowe",
+      "Pojemność kanału komunikacyjnego",
+      "Twierdzenie Shannona o kodowaniu źródła",
+      "Twierdzenie o kodowaniu kanałowym",
+      "Zastosowania w systemach telekomunikacyjnych"
+    ]
+  }
+}

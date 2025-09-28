@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plan Zajęć - Przedmioty i Sylabusy</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header class="app-header">
+            <h1>Plan Zajęć</h1>
+            <p class="app-subtitle">Wybierz przedmiot aby zobaczyć szczegóły, godziny i sylabus</p>
+            
+            <!-- Session Warning Banner -->
+            <div class="session-warning">
+                <div class="warning-icon">⚠️</div>
+                <div class="warning-text">
+                    <strong>Uwaga:</strong> Przesłane pliki są przechowywane tylko podczas bieżącej sesji. 
+                    Po odświeżeniu strony wszystkie pliki zostaną utracone.
+                </div>
+            </div>
+        </header>
+
+        <!-- Main View - Subject List -->
+        <div id="main-view">
+            <div class="subjects-grid" id="subjects-grid">
+                <!-- Subject cards will be generated here -->
+            </div>
+            <div class="total-summary">
+                <div class="total-card">
+                    <h3>Łączna liczba godzin</h3>
+                    <span class="total-hours" id="total-hours">0</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Detail View - Subject Details -->
+        <div id="detail-view" class="hidden">
+            <div class="detail-header">
+                <button class="btn btn--secondary back-btn" id="back-btn">
+                    ← Powrót do listy przedmiotów
+                </button>
+                <h2 id="subject-title"></h2>
+            </div>
+            
+            <div class="hours-breakdown">
+                <div class="hours-grid" id="hours-grid">
+                    <!-- Hours breakdown will be generated here -->
+                </div>
+            </div>
+
+            <div class="subject-description">
+                <h3>Opis przedmiotu</h3>
+                <p id="subject-description-text"></p>
+            </div>
+
+            <div class="syllabus-section">
+                <div class="syllabus-header">
+                    <h3>Sylabus przedmiotu</h3>
+                    <div class="progress-container">
+                        <div class="progress-info">
+                            <span class="progress-text" id="progress-text">0 / 0 tematów ukończonych</span>
+                            <span class="progress-percentage" id="progress-percentage">0%</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" id="progress-fill"></div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="syllabus-checklist" id="syllabus-checklist">
+                    <!-- Checklist items will be generated here -->
+                </div>
+                
+                <div class="syllabus-actions">
+                    <button class="btn btn--outline" id="clear-progress-btn">Wyczyść postęp</button>
+                    <button class="btn btn--primary" id="mark-all-btn">Zaznacz wszystkie</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
